@@ -1,0 +1,14 @@
+{
+  "ollama_model": "mistral",
+  "ollama_url": "http://localhost:11434",
+  "wake_word": "ghost",
+  "voice_rate": 155,
+  "voice_pitch": 50,
+  "voice_volume": 1.0,
+  "tts_enabled": false,
+  "humor": 75,
+  "honesty": 90,
+  "email": "",
+  "email_password": "",
+  "porcupine_key": ""
+}
